@@ -19,7 +19,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:ff2e97,50:7b2ff7,100:00e5ff" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" height="8" alt=""/>
 
 ## 👾 About Me
 
@@ -29,7 +29,7 @@
 - 🤖 Moving into **AI / LLM security**
 - 💻 Daily driver: **EndeavourOS** · Proxy: **Caido** · Shells: **bash / PowerShell** · Containers: **Docker**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00e5ff,50:7b2ff7,100:ff2e97" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" height="8" alt=""/>
 
 ## 🔌 Connect With Me
 
@@ -41,7 +41,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:ff2e97,50:7b2ff7,100:00e5ff" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" height="8" alt=""/>
 
 ## 🛠️ Languages & Tools
 
@@ -57,7 +57,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00e5ff,50:7b2ff7,100:ff2e97" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" height="8" alt=""/>
 
 ## 🏆 Featured Work
 
@@ -93,7 +93,7 @@ Footprinting, DNS recon, WAF detection, OSINT harvesting and subnet discovery, a
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:ff2e97,50:7b2ff7,100:00e5ff" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" height="8" alt=""/>
 
 ## 🧠 Knowledge Base
 
@@ -106,7 +106,7 @@ Footprinting, DNS recon, WAF detection, OSINT harvesting and subnet discovery, a
 | 🤖 **AI Security** | Prompt injection, insecure output handling, data leakage, agent tool abuse, OWASP LLM Top 10 |
 | 🛡️ **Detection** | Mapping attack techniques to Windows event IDs, Sigma-style rules |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00e5ff,50:7b2ff7,100:ff2e97" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" height="8" alt=""/>
 
 ## 🐍 Contribution Snake
 
