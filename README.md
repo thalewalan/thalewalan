@@ -108,6 +108,16 @@ Footprinting, DNS recon, WAF detection, OSINT harvesting and subnet discovery, a
 
 <img src="assets/divider.svg" width="100%" height="8" alt=""/>
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=thalewalan&hide_border=false&border=7B2FF7&border_radius=16&background=135,0D1117,1A1033&ring=FF2E97&fire=00E5FF&currStreakNum=FFFFFF&sideNums=00E5FF&currStreakLabel=FF2E97&sideLabels=B794F6&dates=8B949E&stroke=7B2FF7" alt="GitHub streak and contributions" width="92%"/>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" height="8" alt=""/>
+
 ## 🐍 Contribution Snake
 
 <div align="center">
