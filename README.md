@@ -10,10 +10,12 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=thalewalan&label=Profile%20Views&color=7b2ff7&style=for-the-badge)
-![Repos](https://img.shields.io/badge/Repos-8-ff2e97?style=for-the-badge)
-![CVE](https://img.shields.io/badge/CVE-1%20Published-00e5ff?style=for-the-badge&labelColor=0d1117)
-![Status](https://img.shields.io/badge/Open%20to-Opportunities-2ecc71?style=for-the-badge)
+![CVE](https://img.shields.io/badge/CVE-Published-ff2e97?style=for-the-badge&logo=hackthebox&logoColor=white)
+![Bugcrowd](https://img.shields.io/badge/Bugcrowd-VDP_Hunter-f26822?style=for-the-badge&logo=bugcrowd&logoColor=white)
+![AD](https://img.shields.io/badge/Active_Directory-Security-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![AI](https://img.shields.io/badge/AI_Security-Learning-9b59b6?style=for-the-badge&logo=openai&logoColor=white)
+![Uni](https://img.shields.io/badge/Goldsmiths-Final_Year-f1c40f?style=for-the-badge&logoColor=white&labelColor=0d1117)
+![Status](https://img.shields.io/badge/Open_to-Opportunities-2ecc71?style=for-the-badge)
 
 </div>
 
@@ -112,35 +114,10 @@ Footprinting, DNS recon, WAF detection, OSINT harvesting and subnet discovery, a
 
 <img src="https://raw.githubusercontent.com/thalewalan/thalewalan/output/snake.svg" alt="contribution snake" width="100%"/>
 
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:ff2e97,50:7b2ff7,100:00e5ff" width="100%" alt=""/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=thalewalan&show_icons=true&theme=radical&hide_border=false&border_color=7b2ff7&bg_color=0d1117" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thalewalan&layout=compact&theme=radical&hide_border=false&border_color=7b2ff7&bg_color=0d1117" alt="languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thalewalan&theme=radical&border=7B2FF7&background=0D1117" alt="streak"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00e5ff,50:7b2ff7,100:ff2e97" width="100%" alt=""/>
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=thalewalan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="trophies"/>
-
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thalewalan&bg_color=0d1117&color=ff2e97&line=7b2ff7&point=00e5ff&area=true&area_color=7b2ff7&hide_border=true" width="100%" alt="activity"/>
+<sub>🛡️ I only test assets that are in scope of a disclosure or bug bounty program, and I don't publish unresolved issues.</sub>
 
 </div>
-
-> 🛡️ I only test assets that are in scope of a disclosure or bug bounty program, and I don't publish unresolved issues.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00e5ff,35:2d6cff,70:7b2ff7,100:ff2e97&section=footer" width="100%" alt=""/>
