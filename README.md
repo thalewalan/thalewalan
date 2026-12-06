@@ -26,8 +26,6 @@
 - 🏰 Deep into **Active Directory** security and **Windows internals**
 - 🤖 Moving into **AI / LLM security**
 - 💻 Daily driver: **EndeavourOS** · Proxy: **Caido** · Shells: **bash / PowerShell** · Containers: **Docker**
-- 📬 Projects, writeups and updates are on [**LinkedIn**](https://www.linkedin.com/in/YOUR-HANDLE)
-- ⚡ Fun fact: I read RFCs for fun, and I'm still not sure that's healthy
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00e5ff,50:7b2ff7,100:ff2e97" width="100%" alt=""/>
 
